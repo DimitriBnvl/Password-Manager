@@ -1,4 +1,4 @@
-# Password-Manageger
+# Password-Manager
 ## Overview
 For Day 29 of the 100 Days of Code course, I made a simple app for storing all of your passwords locally on your device, arguably reducing the risk of passwords being stolen online or for them to be physically lost on a piece of paper. 
 
